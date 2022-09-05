@@ -1,1 +1,0 @@
-Here comes the holon architecture diagram
