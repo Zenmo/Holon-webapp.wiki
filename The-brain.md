@@ -27,6 +27,8 @@ Features:
 3.  GUI that allows for inspection of states of data in the model and in this database; adds metadata to that data (key translation, popover information, default settings, ranges, etc)
 4.  Automated error processing (in staging environment) that updates the overview
 
+![application architecture](https://user-images.githubusercontent.com/32770108/189153299-0e70d0c2-b75e-4e3b-beb3-743a89019adf.png)
+
 ## Pre- and postprocessing to and from the model engine
 ## (the model engine itself, if we choose to drop the AnyLogic API)
 
