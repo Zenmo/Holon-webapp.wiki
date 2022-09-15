@@ -30,6 +30,9 @@ Features:
 ![application architecture](https://user-images.githubusercontent.com/32770108/189153299-0e70d0c2-b75e-4e3b-beb3-743a89019adf.png)
 
 ## Pre- and postprocessing to and from the model engine
+
+Inputs to the model have the current form:
+https://github.com/ZEnMo/HOLON/blob/main/Base/config_gridNodes_1000_gridConnections.txt
 ## (the model engine itself, if we choose to drop the AnyLogic API)
 
   
