@@ -9,3 +9,4 @@
 | 06-Dec | Developed the 11-Oct wireframe (incl. storylines)     | X         |
 | 10-Jan | Sandbox prototype user test III                       |           |
 | 24-Jan | Full tool user test                                   |           |
+| Feb | Developed the challenge mode                                   |      x   |
