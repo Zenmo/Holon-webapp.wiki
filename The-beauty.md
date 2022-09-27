@@ -2,6 +2,11 @@
 
 There are roughly 4 modes of interaction that we need to be able to serve. Each have distinct approaches in terms of level of interaction, difficulty, freedom and context. In preferred order of delivery:
 
+
+## Designs
+
+The first version of the mockup is available at https://xd.adobe.com/view/80716de6-fae6-4d41-82fb-e5a5d67de795-d522/
+
   
 
 ## Wikipedia
