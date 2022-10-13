@@ -5,7 +5,7 @@
 | 06-Oct | Wireframe "user" test @ H2O workshop (with client)    |           |
 | 11-Oct | Wireframe delivery date                               | X         |
 | 08-Nov | Sandbox prototype user test                           |           |
-| 29-Nov | Sandbox prototype user test II                        |           |
+| 29-Nov | Sandbox prototype user test II (first version for 6 dec!)                     |       x    |
 | 06-Dec | Developed the 11-Oct wireframe (incl. storylines)     | X         |
 | 10-Jan | Sandbox prototype user test III                       |           |
 | 24-Jan | Full tool user test                                   |           |
