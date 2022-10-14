@@ -39,3 +39,8 @@ UML / diagram missing:
 Next time:
 1. Define research and/or experiments that reduce uncertainty
 2. Prioritize the interfaces, work out the highest priority and decide on  intermediate solutions for the other interfaces
+
+
+### UML
+![architecture_puzzle_v2-03](https://user-images.githubusercontent.com/14875123/195861539-1d2320bf-9269-4b30-89e0-3305899f9b79.png)
+
