@@ -24,11 +24,11 @@ Definitions:
 5. Challenge mode  
    *Unguided user journey where the user takes action themselves to reach a certain set goal*
 
-**Roles **and corresponding interface in the HOLON tool:
-1. **User **- Frontend
+**Roles** and corresponding interface in the HOLON tool:
+1. **User** - Frontend
 2. **Content manager** - CMS
-3. **Modelers **- Metadata admin section in CMS (requires domain knowledge)
-4. **Developers **- Configs, scripts, modules & services (everything in repo)
+3. **Modelers** - Metadata admin section in CMS (requires domain knowledge)
+4. **Developers** - Configs, scripts, modules & services (everything in repo)
 
 
 UML / diagram missing:
