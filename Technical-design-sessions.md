@@ -74,3 +74,8 @@ Agenda:
     3. Combined with interactive frontend data and triggered by the HOLON service that triggers the AL model
     4. Some post processing by the HOLON service that serves the result back to the frontend
 
+## UML
+![architecture_puzzlev3-03](https://user-images.githubusercontent.com/14875123/196219899-9335faa7-d153-46cb-b1d7-23b810200f67.png)
+### Economisch
+![architecture_puzzlev3-04](https://user-images.githubusercontent.com/14875123/196219958-178a3866-51c4-4fc6-97f8-b3db8d9c3eed.png)
+
