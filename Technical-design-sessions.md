@@ -1,5 +1,6 @@
 # Session 1
 ---
+### Written overview
 Backend consists of:
 1. Django core 
    1. Django database
@@ -15,7 +16,7 @@ Backend consists of:
     3. Financial wizzard (t.b.a.) 
 
 
-Definitions:
+### Definitions:
 1. ETM scenario  
 *A scenario in the ETM*
 3. HOLON scenario  
@@ -32,12 +33,12 @@ Definitions:
 4. **Developers** - Configs, scripts, modules & services (everything in repo)
 
 
-UML / diagram missing:
+### UML / diagram missing:
 1. Cost service from Quintel
 2. Post- and preprocessing interface on HOLON service
 
 
-Next time:
+### Next time:
 1. Define research and/or experiments that reduce uncertainty
 2. Prioritize the interfaces, work out the highest priority and decide on  intermediate solutions for the other interfaces
 
@@ -47,12 +48,13 @@ Next time:
 ---
 # Session 2
 
-Agenda:
+## Agenda:
 1. Add the ETM cost module to the UML
 2. Add roles to information flows where applicable
 3. Define research and/or proof of concepts that reduce uncertainty 
 4. Prioritize the interfaces, work out the highest priority and decide on intermediate solutions for the other interfaces
 
+## Reminder of roles 
 **Roles** and corresponding interface in the HOLON tool:
 1. **User** - Frontend
 2. **Content manager** - CMS
@@ -62,7 +64,8 @@ Agenda:
 
 ## Missing in the UML
 1. Scheduler / cron job
-2. 
+2. Testing
+
 
 
 ## POC - start that engine
@@ -76,6 +79,19 @@ Agenda:
 
 ## UML
 ![architecture_puzzlev3-03](https://user-images.githubusercontent.com/14875123/196219899-9335faa7-d153-46cb-b1d7-23b810200f67.png)
-### Economisch
+### Economic
 ![architecture_puzzlev3-04](https://user-images.githubusercontent.com/14875123/196219958-178a3866-51c4-4fc6-97f8-b3db8d9c3eed.png)
+
+---
+
+# Session 3
+
+## Agenda
+1. Missing items in the diagram
+    1. Scheduling
+    2. Testing
+2. Design data models (SQL modelling)
+2. CI (e.g. can we use github actions to synchronize model dependencies through for instance a `.yaml` file?)
+3. Testing? Sanity testing?
+
 
