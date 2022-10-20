@@ -14,6 +14,7 @@ Disadvantages:
 * Github integration not always straightforward
 
 # Docker Compose in a single app service
+## Preffered solution
 
 ![docker-compose](https://user-images.githubusercontent.com/32770108/196889022-cbbef8f7-98bd-4030-bf60-88ed01104b41.png)
 
