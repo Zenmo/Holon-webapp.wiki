@@ -17,7 +17,10 @@ Solutions to couple to `cloudclient`? To implement edits on the datamodel?
 
 ## Configs through the CMS instead of yamls - 3 days
 Overview:  
-1. Test
+1. cloudclient api config (contains API key and the server url)
+2. cloudclient experiment config (model version, parameters, etc)
+3. economic config (does not completely exist, some values are hardcoded; but contains querries)
+4. upscaling config (contains queries and mapping of variables)
 
 
 ## Caching - 3 days
