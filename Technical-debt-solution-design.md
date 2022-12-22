@@ -4,6 +4,11 @@ To discuss:
 1. Generic solution for applying data manipulations from interactive inputs such as:
     1. Scaling all assets based on a grid connections
     2. Scaling specific assets based on ID 
+2. Development environment for the AnyLogic model guys?
+
+Solutions to couple to `cloudclient`? To implement edits on the datamodel?
+- [Djantic](https://jordaneremieff.github.io/djantic/usage/) allows to use the `pydantic` logic of [exporting](https://jordaneremieff.github.io/djantic/usage/#exporting-model-data) models 
+- Just basic serialization? `serialized_obj = serializers.serialize('json', [ obj, ])`
 
 
 ## Add tests - 4 days
