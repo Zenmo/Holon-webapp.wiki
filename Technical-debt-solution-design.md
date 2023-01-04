@@ -13,13 +13,20 @@ Solutions to couple to `cloudclient`? To implement edits on the datamodel?
 
 ### Development environment
 
-4 features that could be useful:
+Features that could be useful:
+1. A development environment that allows for relatively easy changes to the datamodel
 1. Copy the production base to local
 2. A generative way of building scenario's based on math (distributions, shares of, types, etc) 
 3. A way of pushing locally developed model configurations
 4. Ability to generate JSON files for local simulation with AL
 5. If we implement a way of getting data (e.g. technical assumptions) from Django DB ahead of running AL, then it should be able to get that data from production locally
 6. It should be possible to connect to intermediate steps of the model chain; e.g. contact an API endpoint for each of the services (economic, upscaling, etc.).
+
+### Functional requirements
+1. Ability to map interactive inputs to specific parts of the datamodel such as asset atributes
+2. Filter functionality for mapping interactive inputs (conditionals)
+3. The mapping should be able to balance attribute groups (total amount of cars is constant if technology share changes) 
+4. One interactive input should be able to map to multiple filter-and-adjust steps
 
 
 ## Add tests - 4 days
