@@ -1,5 +1,8 @@
 ## Datamodel to the backend - 10/12 days
 
+![databasedingetje](https://user-images.githubusercontent.com/78690362/210593899-24e7279e-a4ec-4e9d-9d25-fe89fbad4126.png)
+
+
 To discuss:
 1. Generic solution for applying data manipulations from interactive inputs such as:
     1. Scaling all assets based on a grid connections
