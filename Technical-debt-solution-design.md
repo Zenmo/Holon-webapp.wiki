@@ -11,6 +11,17 @@ Solutions to couple to `cloudclient`? To implement edits on the datamodel?
 - Just basic serialization? `serialized_obj = serializers.serialize('json', [ obj, ])`
 
 
+### Development environment
+
+4 features that could be useful:
+1. Copy the production base to local
+2. A generative way of building scenario's based on math (distributions, shares of, types, etc) 
+3. A way of pushing locally developed model configurations
+4. Ability to generate JSON files for local simulation with AL
+5. If we implement a way of getting data (e.g. technical assumptions) from Django DB ahead of running AL, then it should be able to get that data from production locally
+6. It should be possible to connect to intermediate steps of the model chain; e.g. contact an API endpoint for each of the services (economic, upscaling, etc.).
+
+
 ## Add tests - 4 days
 
 ## Clean up economic module - 3 days
