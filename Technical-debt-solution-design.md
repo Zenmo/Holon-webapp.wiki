@@ -44,7 +44,7 @@ With the dumpdata functionality it is easy to generate json files from the datab
 ### Functional requirements
 1. Ability to map interactive inputs to specific parts of the datamodel such as asset atributes
 
-We can create a parent model or link to [generic relations](https://docs.djangoproject.com/en/4.1/ref/contrib/contenttypes/#generic-relations) to control which attribute a interactive input maps to, Or use [django polymorphic](https://django-polymorphic.readthedocs.io/en/stable/)/
+We can create a parent model or link to [generic relations](https://docs.djangoproject.com/en/4.1/ref/contrib/contenttypes/#generic-relations) to control which attribute a interactive input maps to, Or use [django polymorphic](https://django-polymorphic.readthedocs.io/en/stable/)
 If done well this hierarchy of models will make it easy to fulfill the other requirements because you can filter, group based on the model type.
 
 2. Filter functionality for mapping interactive inputs (conditionals)
