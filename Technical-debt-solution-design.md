@@ -51,6 +51,9 @@ If done well this hierarchy of models will make it easy to fulfill the other req
 3. The mapping should be able to balance attribute groups (total amount of cars is constant if technology share changes) 
 4. One interactive input should be able to map to multiple filter-and-adjust steps
 
+### Modules
+
+![software architecture](https://user-images.githubusercontent.com/32770108/214073064-453d57f9-92d1-44ae-9cc5-8cefcbd02370.png)
 
 ## Add tests - 4 days
 
