@@ -81,3 +81,6 @@ The Django backend consists of 2 interfaces: the CMS (Wagtail) and the django-ad
 ### Export the datamodel configuration to a fixture
 1. In your terminal that is in the `src` folder run:  
   `manage.py dumpdata --natural-primary --natural-foreign > <fixture_name>.json`
+
+### Import datamodel from fixture
+Hoe doe je dit?
