@@ -4,7 +4,7 @@ Een interactief element bestaat uit de volgende parameters:
 1. **Scenario**   
 Dit is de data en configuratie die bij de casus hoort (o.a. AnyLogic model, API-key, opschalingsconfiguratie, het datamodel van het "startpunt transitie")  
 **Belangrijk!** via het scenario wordt het interactieve element beschikbaar in de interactie modi. Dat moet **ook** op het casus niveau ingesteld worden. 
-2. **Level ** 
+2. **Level** 
 Wordt gebruikt om het interactieve element op het juiste niveau te tonen in de holarchie/genestheid view. Als je dit niet instelt, wordt het element **niet **getoond in die view. 
 3. **Type**  
     1. Choice single select (**radio group**, je kan maar een optie aanklikken) 
