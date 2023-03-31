@@ -1,0 +1,112 @@
+# Handleiding Interactieve Elementen instellen
+Interactieve elementen bieden de modelleurs de mogelijkheid de regels voor een interactieve omgeving op te zetten. Hiermee kan een gebruiker aan de voorkant zelf experimenteren met de gevolgen die verschillende instellingen hebben op een casus.
+
+Deze handleiding beschrijft de verschillende functionaliteiten van interactieve elementen en wat daar onder hangt. Sommige features staan hier al wel beschreven, maar zijn i.v.m. de tijdelijke ontwikkelstop nog niet geimplementeerd. Deze features staan _schuingedrukt_ aangegeven.
+
+# Interactief element
+Een interactief element bestaat uit een **input element** gecombineerd met een **set regels**. De gebruiker kan aan de voorkant een waarde selecteren welke dan wordt meegegeven aan de regels, waarmee het scenario wordt gemodificeerd en naar AnyLogic wordt gestuurd. De logica van de interactieve elementen wordt uitgevoerd in de volgorde waarin ze op de pagina zijn neergezet.
+
+De mogelijke input elementen zijn:
+
+## Slider
+Een slider heeft een min- en max waarde, een _stapgrootte_, en een set aan regels.
+
+
+## Single select / radio button
+Een single select heeft meerdere opties waar er door de gebruiker één van geselecteerd kan worden. Elke optie heeft een **waarde** (heet "option" in het CMS), een **label** (wat de gebruiker te zien krijgt) en een **set van regels**. Bij het selecteren van een optie worden de regels die er onder hangen uitgevoerd in combinatie met de ingestelde waarde (option). De label is wat de gebruiker te zien krijgt
+
+
+## Multiselect
+Hetzelfe als een single select, maar een gebruiker kan meerdere opties tegelijkertijd selecteren. De volgorde waarin deze opties worden uitgevoerd is niet gegarandeerd. 
+
+# Regels
+Met een regel kan een modelleur instellen op welke delen van het scenario welke bewerkingen moeten worden uitgevoerd. Binnen een regel kan je een **model type**, optioneel **model subtype** en **filters** instellen om aan te geven op welke objecten binnen het scenario de regel van toepassing is. Hierna kan je **acties** definieren om in te stellen welke aanpassingen op de geselecteerd objecten moeten worden uitgevoerd.
+_Verder wordt het ook mogelijk om de waarde dat vanuit het interactief element wordt meegegeven (bijv. een slider waarde) binnen een regel te transformeren (schalen, ophogen, delen, etc.)_
+
+## _Value transform (WIP)_
+_Onder een regel kunnen meerdere "value transforms" gehangen worden, die de waarde van het interactief element binnen deze regel kunnen aanpassen. Denk aan bijv. herschalen (slider met range 0-100 naar 3000-4500 mappen) en arithmetics zoals + - / *_.
+
+
+## Filter
+Met een filter kan je een filtering aanbrengen op de objecten van het ingestelde model (sub)type binnen het huidige scenario. De huidig ondersteunde filters zijn:
+
+### - AttributeFilter
+Selecteer objecten waarvan een bepaald attribuut in het model (niet) gelijk, groter of kleiner is dan een vooraf ingestelde waarde
+
+### - RelationAttributeFilter
+Selecteer objecten waarvan een attribuut van een child item of parent item voldoet aan een bepaalde conditie. Dit werkt alleen op de eerste orde relation.
+
+### - DiscreteAttributeFilter
+Hetzelfde als een attribute filter, maar geldt alleen voor enumerations met een dropdown. Dus bijv. een keuze uit de verschillende opties voor ConsumptionAssetType voor een asset.
+
+
+## Filter subselectie
+Met deze opties kan je een subselectie van de gefilterede resultaten nemen.
+
+### - Skip
+Sla de eerste $n$ elementen over in de gefilterde lijst. $n$ is handmatig in te stellen of hangt af van de waarde van het interactief element.
+
+### - Take
+Neem een selectie van $n$ elementen binnen het gefilterde resultaat. Er zijn twee manier om items te nemen, FIRST en RANDOM. FIRST neemt de eerst $n$ elementen in de lijst, en RANDOM neemt een willekeurige $n$ elementen. Net als skip is $n$ is handmatig in te stellen of hangt af van de waarde van het interactief element. 
+
+
+## Acties
+Met acties is het mogelijk objecten toe te voegen, verwijderen, balanceren en attributen aan te passen
+
+### - Factor
+Herschaal de value van het interactief element van 0-100 naar een zelf ingestelde min-max range, en zet een geselecteerd attribuut naar deze waarde. Een factor gaat er altijd van uit dat de waarde van het interactieve element tussen 0 en 100 ligt. Deze houdt zich dus niet aan de grootte van een slider o.i.d.
+
+### - Change Attribute
+Pas de waarde van een attribuutveld aan. Dit kan met meerdere operators: 
+- SET: overschrijf het attribuut met de nieuwe value
+- ADD, SUBTRACT, MULTIPLY EN DIVIDE: combineer de bestaande attribute value en de nieuwe value
+
+De nieuwe value kan handmatig ingesteld zijn of de value zijn van het interactief element. 
+
+### - Remove
+Verwijdert objecten in de gefilterde lijst. Bevat drie modi:
+- REMOVE ALL: verwijder alle objecten
+- REMOVE N: verwijder $n$ objecten
+- KEEP N: verwijder alles behalve $n$ objecten
+
+$n$ is op het moment altijd de waarde van het interactieve element. Om een constant aantal elementen te verwijderen kan je met de TAKE filter-subselectie een handmatig ingesteld aantal objecten selecteren, en dan vervolgens combineren met een REMOVE ALL.
+
+De REMOVE N en KEEP N stappen verwijderen altijd de voorste objecten in de gefilterde lijst eerst.
+
+### - Add 
+Voeg voor $n$ objecten die nog niet een child object van het zelfde type onder zich hebben hangen in de gefilterde lijst één child object per parent toe.
+Het object wat wordt toegevoegd moet gedefinieerd zijn als een "template" object. $n$ hangt af van de waarde van het interactieve element.
+
+Als toelichting, stel we filteren op HouseGridConnection om $4$ ElectricHeatConversionAssets toe te voegen. In het scenario zitten al $2$ HouseGridConnections met een ElectricHeatConversionAsset. Na het uitvoeren van de add zijn er $6$ HouseGridConnections met een ElectricHeatConversionAsset.
+
+### - Set Count 
+Werkt hetzelfde als add, maar zet het aantal child objects van hetzelfde type onder de gefilterde objecten naar een precies aantal.
+
+Als toelichting weer hetzelfde voorbeeld, stel we filteren op HouseGridConnection het aantal  ElectricHeatConversionAssets naar $4$ te zetten. In het scenario zitten al $2$ HouseGridConnections met een ElectricHeatConversionAsset. Na het uitvoeren van de set_count zijn er $4$ HouseGridConnections met een ElectricHeatConversionAsset.
+
+### - BalanceGroup
+Balanceer de onderliggende child models van een lijst gefilterde objecten. 
+In de BalanceGroup geef je een lijst van template objecten mee, die onder de gefilterde objecten moeten komen te hangen. Ook hier gaan we uit van één child object per parent (parent in de gefilterde lijst).
+Van één van de types in de lijst van template objecten wordt het aantal naar de waarde gezet van het interactive element. Welk van de template objecten dit is is in te stellen met de parameter "selected model type name". Vervolgens worden de rest van de objecten gebalanceerd zodat er in totaal even veel child items waren als voorheen.
+
+Als voorbeeld, stel we hebben weer een set HouseGridConnections 🏠 met verschillende types heating assets (🔥, ⚡) die we willen balanceren. 
+
+Het scenario is zo ingesteld:
+```
+GC:     🏠🏠🏠🏠🏠🏠🏠🏠
+Assets: ⚡⚡🔥🔥🔥 🔥🔥🔥
+```
+
+Als we meer ⚡ willen, dan stellen we een balance rule in: als templates geven we 🔥 en ⚡ mee, en als selected model type name geven we het type van ⚡ mee. Het filter is ingesteld op HouseGridConnection, omdat we hieronder de assets willen balance. Wanneer de slider waar deze rule aan hangt op bijv. $5$ wordt gezet, dan wordt het aantal ⚡ naar $5$ gezet onder de HouseGridConnections, en omdat er in totaal $8$ huizen zijn wordt het aantal 🔥 naar $3$ gezet:
+```
+GC:     🏠🏠🏠🏠🏠🏠🏠🏠
+Assets: ⚡⚡⚡⚡⚡🔥🔥🔥
+```
+
+### Add multiple under each parent
+Voeg $n$ child objects toe onder elk van de objecten in het filter. Het object wat moet worden toegevoegd wordt meegegeven als een template object. Voorbeeld:
+```
+🏠🏠🏠  -> add 2 🚗 under each parent -> 🏠🏠🏠
+🚗🚗                                     🚗🚗🚗
+                                          🚗🚗🚗
+                                          🚗🚗
