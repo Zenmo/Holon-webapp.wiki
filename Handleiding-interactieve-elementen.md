@@ -103,7 +103,7 @@ GC:     🏠🏠🏠🏠🏠🏠🏠🏠
 Assets: ⚡⚡⚡⚡⚡🔥🔥🔥
 ```
 
-### Add multiple under each parent
+### - Add multiple under each parent
 Voeg $n$ child objects toe onder elk van de objecten in het filter. Het object wat moet worden toegevoegd wordt meegegeven als een template object. Voorbeeld:
 ```
 🏠🏠🏠  -> add 2 🚗 under each parent -> 🏠🏠🏠
