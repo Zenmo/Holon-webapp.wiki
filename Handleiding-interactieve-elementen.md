@@ -22,9 +22,22 @@ Hetzelfe als een single select, maar een gebruiker kan meerdere opties tegelijke
 Met een regel kan een modelleur instellen op welke delen van het scenario welke bewerkingen moeten worden uitgevoerd. Binnen een regel kan je een **model type**, optioneel **model subtype** en **filters** instellen om aan te geven op welke objecten binnen het scenario de regel van toepassing is. Hierna kan je **acties** definieren om in te stellen welke aanpassingen op de geselecteerd objecten moeten worden uitgevoerd.
 _Verder wordt het ook mogelijk om de waarde dat vanuit het interactief element wordt meegegeven (bijv. een slider waarde) binnen een regel te transformeren (schalen, ophogen, delen, etc.)_
 
-## _Value transform (WIP)_
-_Onder een regel kunnen meerdere "value transforms" gehangen worden, die de waarde van het interactief element binnen deze regel kunnen aanpassen. Denk aan bijv. herschalen (slider met range 0-100 naar 3000-4500 mappen) en arithmetics zoals + - / *_.
+## Value transform
+Onder een regel kunnen meerdere "value transforms" gehangen worden, die de waarde van het interactief element binnen deze regel kunnen aanpassen. De verschillende mogelijkheden zijn:
 
+### - Value Translate
+Voeg een bepaald getal toe aan de waarde van het interactief element. Mag ook negatief zijn.
+
+### - Value Scale
+Schaal de waarde met een bepaalde factor
+
+### - Value Map Range
+Map een range naar een andere range. Als bijv. je slider van 0 tot 10 loopt vul je dit in in de "value min" en "value max" velden, en daarna kan je laten zien naar welke andere range je dit wilt mappen. Dit betekent dat als de waarde van het interactief element gelijk is aan "value min", dan wordt die veranderd naar de waarde ingevuld voor "new range min", en idem voor de max velden.
+
+### - Round
+Rondt de waarde af naar een heel getal. Hier zijn 3 mogelijke varianten, ROUND, CEIL en FLOOR.
+
+Er kunnen meerdere value transforms achter elkaar worden toegepast, en ze worden altijd in de bovenstaande volgorde uitgevoerd.
 
 ## Filter
 Met een filter kan je een filtering aanbrengen op de objecten van het ingestelde model (sub)type binnen het huidige scenario. De huidig ondersteunde filters zijn:
