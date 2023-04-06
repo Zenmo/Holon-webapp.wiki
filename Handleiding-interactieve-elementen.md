@@ -34,7 +34,11 @@ Selecteer objecten waarvan een bepaald attribuut in het model (niet) gelijk, gro
 
 ### - RelationAttributeFilter
 Selecteer objecten waarvan een attribuut van een child item of parent item voldoet aan een bepaalde conditie. Dit werkt alleen op de eerste orde relation.
-_Deze kan ook geinvert worden, dus selecteer objecten die **niet** een bepaalde relatie hebben (WIP)_
+Deze kan ook geinvert worden, dus selecteer objecten die **niet** een bepaalde relatie met condities hebben.
+
+### - RelationExistsFilter
+Selecteer objecten waar een bepaalde relatie aanwezig is. Dit werkt alleen op de eerste orde relation.
+Deze kan ook geinvert worden, dus selecteer objecten die **niet** een bepaalde relatie hebben.
 
 ### - DiscreteAttributeFilter
 Hetzelfde als een attribute filter, maar geldt alleen voor enumerations met een dropdown. Dus bijv. een keuze uit de verschillende opties voor ConsumptionAssetType voor een asset.
