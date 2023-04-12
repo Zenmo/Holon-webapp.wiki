@@ -134,6 +134,6 @@ Het controleren van de uitvoering van regels vereist het lezen van JSON-gegevens
 
 1. Maak een request naar het /holon/ endpoint. Dit kan door naar bijvoorbeeld naar een casus te gaan en een slider te bewegen.
 
-2. Kijk naar het resultaat van het request om de JSON-gegevens te vinden. Klik op de webpagina op _F12_, ga naar het _network tablad_, klik op een /holon/ request en als laatst klik op _Response_. Voor lokaal gebruik is dit request http://localhost:8000/wt/api/nextjs/v2/holon/
+2. Kijk naar het resultaat van het request om de JSON-gegevens te vinden. Klik op de webpagina op _F12_, ga naar het _network tablad_, klik op het laatste /holon/ request en als laatst klik op _Response_. Het kan zijn dat je een slider opnieuw moet bewegen zodat er een nieuwe request gedaan wordt. Voor lokaal gebruik is dit request http://localhost:8000/wt/api/nextjs/v2/holon/
 
 3. De JSON van het bewerkte scenario zoals die naar Anylogic wordt gestuurd, staat in de return body onder "scenario".
