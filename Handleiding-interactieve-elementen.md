@@ -46,8 +46,14 @@ Met een filter kan je een filtering aanbrengen op de objecten van het ingestelde
 Selecteer objecten waarvan een bepaald attribuut in het model (niet) gelijk, groter of kleiner is dan een vooraf ingestelde waarde
 
 ### - RelationAttributeFilter
-Selecteer objecten waarvan een attribuut van een child item of parent item voldoet aan een bepaalde conditie. Dit werkt alleen op de eerste orde relation.
+Selecteer objecten waarvan een attribuut van een child item of parent item voldoet aan een bepaalde conditie. Dit werkt alleen op de eerste orde relaties.
 Deze kan ook geinvert worden, dus selecteer objecten die **niet** een bepaalde relatie met condities hebben.
+
+### - SecondOrderRelationAttributeFilter
+Selecteer objecten waarvan een attribuut van een child item of parent item en daar weer de child item of parent item voldoet aan een bepaalde conditie. Dit werkt alleen op de tweede orde relaties.
+Deze kan ook geinvert worden, dus selecteer objecten die **niet** een 2e order relatie met condities hebben.
+
+❗❗❗ Wanneer je een second order relation type aan wilt passen in een filter moet je altijd de complete boom doorlopen. Dus Relation field -> Relation field subtype -> Second order relation field -> Second order relation field subtype en dan klopt alle data. ❗❗❗ 
 
 ### - RelationExistsFilter
 Selecteer objecten waar een bepaalde relatie aanwezig is. Dit werkt alleen op de eerste orde relation.
