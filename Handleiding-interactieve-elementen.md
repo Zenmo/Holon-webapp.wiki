@@ -144,7 +144,15 @@ Het controleren van de uitvoering van regels vereist het lezen van JSON-gegevens
 
 3. De JSON van het bewerkte scenario zoals die naar Anylogic wordt gestuurd, staat in de return body onder "scenario".
 
-# Gekloonde scenario's opschonen _(WIP)_
+# Attributen en subklasse overzicht
+Alle model attributen en subklassen voor het instellen van scenario regels voor interactieve elementen kunnen op de volgende pagina gevonden worden:
+
+http://holontool.nl/wt/cms/modelconfig/schema
+
+
+Per hoofdklasse is te zien welke subklassen eronder vallen. Voor elke klasse is te zien welke attributen deze heeft. Hier wordt dezelfde schrijfwijze aangehouden zoals het in het CMS ingevuld kan worden. Als een attribuut een relatie attribuut is, d.w.z. het verwijst naar een ander model, dan zal achter de naam het sluisteken (|) staan gevolgd door de klasse van de relatie.
+
+# Gekloonde scenario's opschonen
 Mochten er door fouten gekloonde modellen achterblijven, dan kunnen deze automisch opgeschoond worden.
 
 1. Ga naar het volgende endpoint: http://localhost:8000/wt/api/nextjs/v2/cleanup/ \
