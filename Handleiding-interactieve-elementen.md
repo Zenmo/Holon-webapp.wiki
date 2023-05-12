@@ -18,6 +18,33 @@ Een single select heeft meerdere opties waar er door de gebruiker één van gese
 ## Multiselect
 Hetzelfe als een single select, maar een gebruiker kan meerdere opties tegelijkertijd selecteren. De volgorde waarin deze opties worden uitgevoerd is niet gegarandeerd. 
 
+# Waarden meegeven in de CMS
+Wanneer interactieve elementen worden geplaatst op een pagina kunnen er waarden worden meegegeven. 
+
+## Default waarden
+Een default waarde toont het element met deze waarde en deze wordt ook meegestuurd. Een gebruiker kan deze default waarde overschrijven. Een default waarde geldt altijd alleen in de section waarin deze is aangemaakt. 
+
+## Target waarden
+Met target values heb je de mogelijkheid om een interactief element met een waarde mee te geven aan alle onderliggende sections op een pagina. Dit werkt als volgt:
+- het element wordt onzichtbaar meegegeven aan alle onderliggende sections. 
+- als hetzelfde element met een nieuwe target value in een onderliggende section wordt toegevoegd overschrijft dit de target value voor alle sections die daar weer onder liggen. 
+- als het element zichtbaar in een section wordt aangemaakt wordt de target value niet gebruikt. 
+
+## De volgorde van prioriteit waarden 
+Voor zichtbare elementen:
+
+- input van de gebruiker
+- default value meegegeven aan het element in de CMS op pagina niveau
+- indien geen default waarde: 0 of eerste optie.
+
+Voor ontzichtbare elementen:
+
+- default value meegegeven aan het element in de CMS op pagina niveau
+- target value
+- indien geen waarde - dan wordt het element niet meegestuurd met de API call om de KPIs te berekenen.
+
+In geval van multi-select kunnen er target values én default values worden meegegeven aan een interactive input. De target values verhuizen mee naar de volgende sectie, de default values gelden alleen voor de huidige sectie. 
+
 # Regels
 Met een regel kan een modelleur instellen op welke delen van het scenario welke bewerkingen moeten worden uitgevoerd. Binnen een regel kan je een **model type**, optioneel **model subtype** en **filters** instellen om aan te geven op welke objecten binnen het scenario de regel van toepassing is. Hierna kan je **acties** definieren om in te stellen welke aanpassingen op de geselecteerd objecten moeten worden uitgevoerd.
 _Verder wordt het ook mogelijk om de waarde dat vanuit het interactief element wordt meegegeven (bijv. een slider waarde) binnen een regel te transformeren (schalen, ophogen, delen, etc.)_
