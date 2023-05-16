@@ -39,8 +39,8 @@ Voor zichtbare elementen:
 
 Voor ontzichtbare elementen:
 
-- default value meegegeven aan het element in de CMS op pagina niveau
-- target value
+- default value meegegeven aan het element in de CMS op pagina niveau (deze geldt alleen voor de sectie waarin het element wordt toegevoegd). 
+- target value (deze geld voor alle onderliggende secties).
 - indien geen waarde - dan wordt het element niet meegestuurd met de API call om de KPIs te berekenen.
 
 In geval van multi-select kunnen er target values én default values worden meegegeven aan een interactive input. De target values verhuizen mee naar de volgende sectie, de default values gelden alleen voor de huidige sectie. 
