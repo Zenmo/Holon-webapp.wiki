@@ -120,7 +120,7 @@ Voeg willekeurige ruis toe aan de attributen van de geselecteerde objecten. Er z
 - NORMAL: een normaalverdeling met gemiddelde `mean` en variantie `sigma`
 - TRIANGLE: een driehoeksverdeling met minimum `min_value`, piek `mean` en maximum `max_value`
 
-Voor elk attribuut wordt een trekking gemaakt van de geselecteerde verdeling, en deze absolute waarde wordt bij het attribuut *opgeteld*. 
+Voor elk attribuut wordt een trekking gemaakt van de geselecteerde verdeling, en hiervan wordt de absolute waarde van de trekking bij het attribuut **opgeteld**. 
 
 ### - Remove
 Verwijdert objecten in de gefilterde lijst. Bevat drie modi:
