@@ -92,6 +92,7 @@ Hetzelfde als een attribute filter, maar geldt alleen voor enumerations met een 
 
 ## Filter subselectie
 Met deze opties kan je een subselectie van de gefilterede resultaten nemen.
+Er zijn twee modi: ABSOLUTE en RELATIVE. Het eerste houdt in dat het absolute getal als waarde wordt genomen, en het tweede houdt in dat een bepaald percentage van de gefilterde resultaten wordt gebruikt als hoeveelheid. Dit percentage moet een getal tussen 0 en 100 zijn.
 
 ### - Skip
 Sla de eerste $n$ elementen over in de gefilterde lijst. $n$ is handmatig in te stellen of hangt af van de waarde van het interactief element.
@@ -112,6 +113,14 @@ Pas de waarde van een attribuutveld aan. Dit kan met meerdere operators:
 - ADD, SUBTRACT, MULTIPLY EN DIVIDE: combineer de bestaande attribute value en de nieuwe value
 
 De nieuwe value kan handmatig ingesteld zijn of de value zijn van het interactief element. 
+
+### - Attribute Noise
+Voeg willekeurige ruis toe aan de attributen van de geselecteerde objecten. Er zijn drie typen ruis beschikbaar:
+- UNIFORM: uniforme verdeling tussen `min_value` en `max_value`
+- NORMAL: een normaalverdeling met gemiddelde `mean` en variantie `sigma`
+- TRIANGLE: een driehoeksverdeling met minimum `min_value`, piek `mean` en maximum `max_value`
+
+Voor elk attribuut wordt een trekking gemaakt van de geselecteerde verdeling, en deze absolute waarde wordt bij het attribuut *opgeteld*. 
 
 ### - Remove
 Verwijdert objecten in de gefilterde lijst. Bevat drie modi:
